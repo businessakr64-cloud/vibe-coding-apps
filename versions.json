@@ -1,0 +1,30 @@
+[
+ {
+  "tag_name": "vibe-video-0.2.0",
+  "published_at": "2026-12-15T10:00:27Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.2.0",
+  "body": "### Ajouts\n- Onglet Montage : coupe ta vidéo, retire un morceau, ajoute de la musique et des bruitages.\n- Modifie les textes d'une vidéo fabriquée par Claude, sans lui demander.\n- Sépare la voix et la musique d'une vidéo (Mac).\n\n### Corrections\n- Le son ne se coupe plus pendant la lecture d'un montage.\n",
+  "assets": [
+   {
+    "name": "vibe-video-0.2.0-mac-arm64.zip",
+    "size": 2228320,
+    "digest": "sha256:27495f46bae125904e1c9d020d16015e9cb5f3f71871864ead5ed7096bf393da",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.2.0/vibe-video-0.2.0-mac-arm64.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "layoutflow-0.2.1",
+  "published_at": "2026-12-15T10:02:11Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/layoutflow-0.2.1",
+  "body": "### Ajouts\n- Dossiers pour ranger tes maquettes, avec un nom, une date et une note.\n- Photos Pixabay et images de ton ordinateur.\n- Export HTML page par page.\n- Enregistrement automatique.\n\n### Corrections\n- Importer des pages garde les liens de présentation entre les écrans.\n- Les polices s'affichent pareil sur Mac et sur Windows.\n",
+  "assets": [
+   {
+    "name": "layoutflow-0.2.1-mac-arm64.zip",
+    "size": 3614262,
+    "digest": "sha256:7426c2c9a40f9f361aa6ac86ce5e75dc87d4b83f77a436ec3bcfb4b3de3851ef",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.1/layoutflow-0.2.1-mac-arm64.zip"
+   }
+  ]
+ }
+]
