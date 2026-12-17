@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "layoutflow-0.2.2",
+  "published_at": "2026-12-17T16:16:57Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/layoutflow-0.2.2",
+  "body": "### Ajouts\n- LayoutFlow est maintenant disponible sur Windows.\n- Mention de propriété sur l'accueil et dans les réglages.\n\n### Corrections\n- La fenêtre s'ouvre à la bonne taille sur un petit écran.\n",
+  "assets": [
+   {
+    "name": "layoutflow-0.2.2-mac-arm64.zip",
+    "size": 3613840,
+    "digest": "sha256:5a35ea6b37e046c2cee63523446ccac46d91718f09c34afba1670838a1be7a68",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.2/layoutflow-0.2.2-mac-arm64.zip"
+   },
+   {
+    "name": "layoutflow-0.2.2-windows-x64.exe",
+    "size": 3045714,
+    "digest": "sha256:38316d5088d675797382c23db3bf6eba188d5cfb45faea5f99befe53afb70cfc",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.2/layoutflow-0.2.2-windows-x64.exe"
+   }
+  ]
+ },
+ {
   "tag_name": "vibe-video-0.2.0",
   "published_at": "2026-12-15T10:00:27Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.2.0",
