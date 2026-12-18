@@ -1,5 +1,33 @@
 [
  {
+  "tag_name": "vibe-video-0.4.0",
+  "published_at": "2026-12-18T10:25:43Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.4.0",
+  "body": "### Ajouts\n- Exporter te demande toujours où ranger la vidéo : c'est une copie, ta vidéo de travail reste dans le projet avec son montage.\n- Tu ouvres une copie exportée (même déplacée ou renommée) ? Vibe Vidéo rouvre sa vidéo de travail, pour corriger puis exporter à nouveau.\n### Corrections\n- Exporter ne peut plus écraser ta vidéo de travail.\n- La fenêtre « Enregistrer sous » est en français et se souvient du dernier dossier choisi.\n",
+  "assets": [
+   {
+    "name": "vibe-video-0.4.0-mac-arm64.zip",
+    "size": 3027974,
+    "digest": "sha256:979cb490f83f8a039948c8dc63f63877fc5bce3ece1731fae4261c7bac1bdc96",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.4.0/vibe-video-0.4.0-mac-arm64.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "vibe-video-0.2.0",
+  "published_at": "2026-12-15T10:00:27Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.2.0",
+  "body": "### Ajouts\n- Onglet Montage : coupe ta vidéo, retire un morceau, ajoute de la musique et des bruitages.\n- Modifie les textes d'une vidéo fabriquée par Claude, sans lui demander.\n- Sépare la voix et la musique d'une vidéo (Mac).\n\n### Corrections\n- Le son ne se coupe plus pendant la lecture d'un montage.\n",
+  "assets": [
+   {
+    "name": "vibe-video-0.2.0-mac-arm64.zip",
+    "size": 2228320,
+    "digest": "sha256:27495f46bae125904e1c9d020d16015e9cb5f3f71871864ead5ed7096bf393da",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.2.0/vibe-video-0.2.0-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "layoutflow-0.2.2",
   "published_at": "2026-12-17T16:16:57Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/layoutflow-0.2.2",
@@ -16,20 +44,6 @@
     "size": 3045714,
     "digest": "sha256:38316d5088d675797382c23db3bf6eba188d5cfb45faea5f99befe53afb70cfc",
     "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.2/layoutflow-0.2.2-windows-x64.exe"
-   }
-  ]
- },
- {
-  "tag_name": "vibe-video-0.2.0",
-  "published_at": "2026-12-15T10:00:27Z",
-  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.2.0",
-  "body": "### Ajouts\n- Onglet Montage : coupe ta vidéo, retire un morceau, ajoute de la musique et des bruitages.\n- Modifie les textes d'une vidéo fabriquée par Claude, sans lui demander.\n- Sépare la voix et la musique d'une vidéo (Mac).\n\n### Corrections\n- Le son ne se coupe plus pendant la lecture d'un montage.\n",
-  "assets": [
-   {
-    "name": "vibe-video-0.2.0-mac-arm64.zip",
-    "size": 2228320,
-    "digest": "sha256:27495f46bae125904e1c9d020d16015e9cb5f3f71871864ead5ed7096bf393da",
-    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.2.0/vibe-video-0.2.0-mac-arm64.zip"
    }
   ]
  },
