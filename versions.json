@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "vibe-coding-0.13.1",
+  "published_at": "2026-12-18T10:25:56Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.13.1",
+  "body": "### Corrections\n- « Ouvrir une app » montre toutes les vidéos de travail du projet (celles rangées dans videos/ et celles déjà ouvertes dans Vibe Vidéo), jamais les copies exportées ni les fichiers de ressources.\n- La liste des vidéos défile quand il y en a beaucoup.\n",
+  "assets": [
+   {
+    "name": "vibe-coding-0.13.1-mac-arm64.zip",
+    "size": 701615,
+    "digest": "sha256:fc79edddde986cfac45edb002859e3bc6f5b67283d356133e2b58a008215cc11",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.13.1/vibe-coding-0.13.1-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "vibe-video-0.4.0",
   "published_at": "2026-12-18T10:25:43Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.4.0",
