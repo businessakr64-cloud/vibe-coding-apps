@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "vibe-coding-0.15.0",
+  "published_at": "2026-12-21T13:11:44Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.15.0",
+  "body": "### Ajouts\n- Nouveau projet : le dernier dossier choisi reste gardé, et un petit bouton à côté du champ « Dossier » remet celui de Vibe (Documents › Vibe coding — Projets).\n",
+  "assets": [
+   {
+    "name": "vibe-coding-0.15.0-mac-arm64.zip",
+    "size": 703123,
+    "digest": "sha256:350e5e3fc61bb49c0a79e32cde488ff2df7620ead7e97bee58fd1ee92e0aee52",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.15.0/vibe-coding-0.15.0-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "vibe-coding-0.14.0",
   "published_at": "2026-12-18T10:53:04Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.14.0",
