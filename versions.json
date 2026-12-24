@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "vibe-coding-0.19.2",
+  "published_at": "2026-12-24T04:11:15Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.19.2",
+  "body": "### Améliorations\n- Windows ressemble maintenant au Mac : même fenêtre de capture (tailles, police, icônes, mode clair), qui marche aussi avec plusieurs écrans.\n- Barre de l'aperçu et panneau Vibe : de vraies icônes, identiques sur Mac et Windows.\n### Corrections\n- « Exporter le projet » puis « Importer » entre un Mac et un PC : les fichiers avec des accents gardent leur nom et ne bloquent plus l'import.\n- Ordinateurs reliés : un fichier effacé ici entre deux liaisons est aussi effacé sur l'autre ordinateur, sauf s'il y a été modifié. Les noms avec accents passent bien du Mac à Windows.\n- Panneau « Compte » : GitHub s'affiche « Pas encore connecté » quand aucun compte n'est relié.\n- Vidéos fabriquées par Claude sous Windows : plus de franges bleues et orange autour des lettres.\n- Fermer l'app dans les premières secondes du tout premier lancement ne laisse plus l'accueil avec un fichier de réglages ouvert et des réglages qui ne s'enregistrent plus.\n",
+  "assets": [
+   {
+    "name": "vibe-coding-0.19.2-mac-arm64.zip",
+    "size": 1197100,
+    "digest": "sha256:c960c06d93f715c3f5c130800be10fa02946c9eee5e1caf8d1eb8e8366aa040a",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.19.2/vibe-coding-0.19.2-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "vibe-video-0.8.0",
   "published_at": "2026-12-24T04:10:55Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.8.0",
