@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "vibe-video-0.8.0",
+  "published_at": "2026-12-24T04:10:55Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.8.0",
+  "body": "### Ajouts\n- Sous Windows, « Séparer voix et musique » arrive dans l'onglet Montage, comme sur Mac : une piste pour la voix, une pour la musique. Tout se passe sur ton ordinateur, rien n'est envoyé.\n",
+  "assets": [
+   {
+    "name": "vibe-video-0.8.0-mac-arm64.zip",
+    "size": 30548981,
+    "digest": "sha256:0e312f07d01bf29018cdabef88e409dd5345b330976800ebf9468ed0f3f80998",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.8.0/vibe-video-0.8.0-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "layoutflow-0.2.3",
   "published_at": "2026-12-24T04:10:33Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/layoutflow-0.2.3",
