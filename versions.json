@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "layoutflow-0.2.3",
+  "published_at": "2026-12-24T04:10:33Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/layoutflow-0.2.3",
+  "body": "### Ajouts\n- Menu « Exporter » : « Document InDesign, avec Claude » copie la phrase à donner à Claude dans Vibe coding (Mac et Windows).\n### Améliorations\n- Sous Windows, les barres de défilement flottent sur le contenu comme sur Mac : les panneaux ont exactement la même largeur.\n",
+  "assets": [
+   {
+    "name": "layoutflow-0.2.3-mac-arm64.zip",
+    "size": 3613977,
+    "digest": "sha256:39d6a165f93b515e8e6e56bbf729440b2d92813690b0bea0c2533b0f090d2ea7",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.3/layoutflow-0.2.3-mac-arm64.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "vibe-coding-0.15.0",
   "published_at": "2026-12-21T13:11:44Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.15.0",
