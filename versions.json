@@ -1,29 +1,41 @@
 [
  {
-  "tag_name": "vibe-coding-0.19.2",
-  "published_at": "2026-12-24T04:11:15Z",
-  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.19.2",
-  "body": "### Améliorations\n- Windows ressemble maintenant au Mac : même fenêtre de capture (tailles, police, icônes, mode clair), qui marche aussi avec plusieurs écrans.\n- Barre de l'aperçu et panneau Vibe : de vraies icônes, identiques sur Mac et Windows.\n### Corrections\n- « Exporter le projet » puis « Importer » entre un Mac et un PC : les fichiers avec des accents gardent leur nom et ne bloquent plus l'import.\n- Ordinateurs reliés : un fichier effacé ici entre deux liaisons est aussi effacé sur l'autre ordinateur, sauf s'il y a été modifié. Les noms avec accents passent bien du Mac à Windows.\n- Panneau « Compte » : GitHub s'affiche « Pas encore connecté » quand aucun compte n'est relié.\n- Vidéos fabriquées par Claude sous Windows : plus de franges bleues et orange autour des lettres.\n- Fermer l'app dans les premières secondes du tout premier lancement ne laisse plus l'accueil avec un fichier de réglages ouvert et des réglages qui ne s'enregistrent plus.\n",
-  "assets": [
-   {
-    "name": "vibe-coding-0.19.2-mac-arm64.zip",
-    "size": 1197100,
-    "digest": "sha256:c960c06d93f715c3f5c130800be10fa02946c9eee5e1caf8d1eb8e8366aa040a",
-    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.19.2/vibe-coding-0.19.2-mac-arm64.zip"
-   }
-  ]
- },
- {
   "tag_name": "vibe-video-0.8.0",
   "published_at": "2026-12-24T04:10:55Z",
   "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-video-0.8.0",
-  "body": "### Ajouts\n- Sous Windows, « Séparer voix et musique » arrive dans l'onglet Montage, comme sur Mac : une piste pour la voix, une pour la musique. Tout se passe sur ton ordinateur, rien n'est envoyé.\n",
+  "body": "### Ajouts\n- Menu « Effets » dans la Revue : 57 effets prêts à l'emploi en 8 catégories (Texte, Chiffres, 2D, 3D, Images, Filtres, Site et app, Transitions), chacun avec sa vidéo d'exemple et une recherche.\n- Un clic pose l'effet dans ta remarque, au milieu de ta phrase. Demandes-en plusieurs, à plusieurs moments, puis envoie tout à Claude d'un coup.\n- Sous Windows, « Séparer voix et musique » arrive dans l'onglet Montage, comme sur Mac. Tout se passe sur ton ordinateur, rien n'est envoyé.\n### Améliorations\n- Sous Windows, les exports sont plus nets au même poids et gardent leurs vraies couleurs, et les barres de défilement sont fines, comme sur Mac.\n### Corrections\n- Le champ d'une remarque ne perd plus la dictée ni les accents au premier mot écrit.\n- Un projet passé du Mac à Windows retrouve bien la voix et la musique séparées, même quand le nom de la vidéo a des accents.\n",
   "assets": [
    {
     "name": "vibe-video-0.8.0-mac-arm64.zip",
     "size": 30548981,
     "digest": "sha256:0e312f07d01bf29018cdabef88e409dd5345b330976800ebf9468ed0f3f80998",
     "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.8.0/vibe-video-0.8.0-mac-arm64.zip"
+   },
+   {
+    "name": "vibe-video-0.8.0-windows-x64.zip",
+    "size": 43687879,
+    "digest": "sha256:c7a6610099983e06d7510ba518bc4a23ce4801b47bfce8b2bc5c57b9260e0522",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-video-0.8.0/vibe-video-0.8.0-windows-x64.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "vibe-coding-0.19.2",
+  "published_at": "2026-12-24T04:11:15Z",
+  "html_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/tag/vibe-coding-0.19.2",
+  "body": "### Ajouts\n- 57 effets vidéo déjà fabriqués, rangés en 8 catégories : Claude les règle pour ta vidéo au lieu de les inventer. Demande-les avec une phrase, ou avec le menu « Effets » de Vibe Vidéo.\n- Partager un site en ligne le temps de le montrer : panneau « Compte » › « Partager le site en ligne ». Éteint au départ, avec les risques expliqués ; il faut un compte GitHub.\n- Le fichier `.env` (mots de passe, clés) est maintenant protégé dans tous les projets ouverts, pas seulement ceux créés par Vibe coding.\n### Améliorations\n- Windows ressemble maintenant au Mac : même fenêtre de capture, qui marche aussi avec plusieurs écrans, et mêmes icônes partout.\n- Nouveau projet : la copie privée sur GitHub est décochée au départ.\n- Retiré : pen.dev (les maquettes se font dans LayoutFlow), « Continuer sur ton téléphone » et plusieurs boutons en double.\n### Corrections\n- « Exporter le projet » puis « Importer » entre un Mac et un PC : les fichiers avec des accents gardent leur nom.\n- Ordinateurs reliés : un fichier effacé ici est aussi effacé sur l'autre ordinateur, sauf s'il y a été modifié.\n- Fabriquer une vidéo ne laisse plus de fichiers temporaires sur le disque (jusqu'à plusieurs Go).\n- Vidéos fabriquées par Claude sous Windows : plus de franges bleues et orange autour des lettres.\n",
+  "assets": [
+   {
+    "name": "vibe-coding-0.19.2-mac-arm64.zip",
+    "size": 1197100,
+    "digest": "sha256:c960c06d93f715c3f5c130800be10fa02946c9eee5e1caf8d1eb8e8366aa040a",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.19.2/vibe-coding-0.19.2-mac-arm64.zip"
+   },
+   {
+    "name": "vibe-coding-0.19.2-windows-x64.zip",
+    "size": 1310458,
+    "digest": "sha256:05750fee1bccdc6cde32a00d56c2c008efad6bc59b7fb8188031a515c2745e54",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/vibe-coding-0.19.2/vibe-coding-0.19.2-windows-x64.zip"
    }
   ]
  },
@@ -38,6 +50,12 @@
     "size": 3613977,
     "digest": "sha256:39d6a165f93b515e8e6e56bbf729440b2d92813690b0bea0c2533b0f090d2ea7",
     "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.3/layoutflow-0.2.3-mac-arm64.zip"
+   },
+   {
+    "name": "layoutflow-0.2.3-windows-x64.exe",
+    "size": 3044305,
+    "digest": "sha256:818ba1ce770c69936e386dae70d815e1ea5b43158edd8eafac83e15e4d27cd1b",
+    "browser_download_url": "https://github.com/businessakr64-cloud/vibe-coding-apps/releases/download/layoutflow-0.2.3/layoutflow-0.2.3-windows-x64.exe"
    }
   ]
  },
